@@ -12,3 +12,5 @@ Welcome to the OMA-XYZ-Review wiki!
 <a href="https://selftest.iot.nokia.com/" target="_blank">LwM2M Test Server</a>
 
 [LwM2M Test Server](https://selftest.iot.nokia.com/){:target="_blank"}
+
+<p><a href="www.google.com" target="_blank">google_link</a></p>
