@@ -7,7 +7,7 @@ Welcome to the OMA-XYZ-Review wiki!
   * [LwM2M Test Server](https://selftest.iot.nokia.com) Nokia Device Certification Program based in OMA LightweighM2M.
 
 * **LwM2M Test Server**
-  * [LwM2M Test Server](https://selftest.iot.nokia.com/)[newtab] Nokia Device Certification Program based in OMA LightweighM2M.
+  * [LwM2M Test Server](https://selftest.iot.nokia.com/){:target="_blank"} Nokia Device Certification Program based in OMA LightweighM2M.
 
 <a href="https://selftest.iot.nokia.com/" target="_blank">LwM2M Test Server</a>
 
