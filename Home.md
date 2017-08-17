@@ -16,3 +16,6 @@ Welcome to the OMA-XYZ-Review wiki!
 <p><a href="www.google.com" target="_blank">google_link</a></p>
 
 <a href="https://selftest.iot.nokia.com/" rel="nofollow" title="title&quot; target=&quot;_blank">Link</a>
+
+[Google](https://google.com" target="_blank)
+
